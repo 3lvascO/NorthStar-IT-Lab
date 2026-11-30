@@ -29,7 +29,7 @@ The following setting were applied to this Baseline GPO
 | Value               | inbound(blocked)/outbount(allowed) defaults, logging enabled                        |
 | Verification        | Get-NetFirewallProfile shows rules [values](/images/BaselineGPO_Firewall_PS.PNG)                  |
 
-Allowed remote management traffic from domain's ip address to expedite configuration changes effective time (no "gpudate" necessary at individual workstations fo updates to take effect).
+Allowed remote management traffic from domain's ip address to expedite configuration changes effective time (no "gpudate" necessary at individual workstations for updates to take effect).
 
 3. Account Password and Lockout Policy
    Configured domain-user password and lockout policies at the domain level, separately from the workstation baseline GPO.
